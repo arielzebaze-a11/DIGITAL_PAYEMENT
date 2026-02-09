@@ -40,3 +40,24 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Dossiers de dépendances (Très lourd, ne jamais envoyer)
+node_modules/
+
+# Sortie de build (Généré automatiquement)
+/dist/
+/tmp/
+/out-tsc/
+
+# Fichiers de secrets et jetons (Pour éviter l'erreur de sécurité que tu as eue)
+*.txt
+.env
+.token
+
+# IDE (Fichiers de configuration VS Code)
+.vscode/
+.history/
+
+# Divers
+.DS_Store
+npm-debug.log
