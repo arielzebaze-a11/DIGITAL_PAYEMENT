@@ -1,0 +1,15 @@
+
+
+.button {
+    background: linear-gradient(45deg, #007bff, #6610f2); /* Dégradé pour le bouton */
+    color: white;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto; /* Pour que l'image soit responsive */
+}
+
+#section1{
+    background-color: rgb(171, 174, 255);
+}

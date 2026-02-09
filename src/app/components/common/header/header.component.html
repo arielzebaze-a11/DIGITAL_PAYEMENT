@@ -1,0 +1,58 @@
+<!-- Header -->
+<div class="header center sticky-autohide" [class.transparent-light]="isTransparent">
+  <div class="container">
+    <div class="header-logo">
+        <h3 class="uppercase letter-spacing-1">
+        <img class="image_logo" src="assets/images/logo_digital4.png">
+      </h3>
+    </div>
+
+      <!-- Menu -->
+    <div class="header-menu" [ngClass]="{ 'show': isMenuOpen }">
+      <ul class="nav">
+        <!-- Dropdown Item 
+        <li class="nav-item">
+          <a class="nav-link" [ngClass]="{ 'd-toggle': true }" href="javascript:void(0)" (click)="toggleDropdown(0)"><b>Home</b></a>
+          <ul class="nav-dropdown" [ngClass]="{ 'show': isMenuOpen && activeDropdown === 0 }">
+            <li class="nav-dropdown-item"><a class="nav-dropdown-link" routerLink="/">Home</a></li>
+
+          </ul>
+         
+          <a href="javascript:void(0)" class="nav-dropdown-toggle" [ngClass]="{ 'active': isMenuOpen && activeDropdown === 0 }" (click)="toggleDropdown(0)"></a>
+
+          
+        </li>-->
+
+        <li class="nav-item" (click)="closeMenu()">
+          <a class="nav-link" routerLink="/">Home</a>
+        </li>
+
+        <li class="nav-item" (click)="closeMenu()">
+          <a class="nav-link" routerLink="/financial">Financial Services and Fintech</a>
+        </li>
+
+        <li class="nav-item" (click)="closeMenu()">
+          <a class="nav-link" routerLink="/contact">Contact us</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="header-menu-buttons">
+      <ul class="list-inline-sm">
+        <li><a href="/"><i class="bi bi-facebook"></i></a></li>
+        <li><a href="/"><i class="bi bi-twitter-x"></i></a></li>
+        <li><a href="/"><i class="bi bi-linkedin"></i></a></li>
+        <li><a href="/"><i class="bi bi-telephone"> (+237) 695 22 33 42</i></a></li>
+        
+
+      </ul>
+    </div>
+
+    <!-- Menu Toggle -->
+    <button class="header-toggle" [class.toggle-close]="isMenuOpen" (click)="toggleMenu()">
+      <span></span>
+    </button>
+  </div>
+</div>
+<!-- end Header -->

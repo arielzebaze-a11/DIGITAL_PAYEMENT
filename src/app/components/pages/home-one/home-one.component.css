@@ -1,0 +1,273 @@
+@import 'aos/dist/aos.css';
+* {
+    margin: 0;
+    padding:0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing:content-box;
+}
+
+#background1{
+    width:200px;
+    height:100px;
+}
+
+.px-4.px-lg-5 {
+    margin-top: 2.5em;
+}
+
+.px-4 .section-xl  {
+    padding-top: calc(100vw - 78vw - 1rem);
+    padding-bottom: calc(100vw - 85vw - 8rem);
+    padding-left: calc(100vw - 75vw - 4px);
+    background-image: url("../../../../assets/images/background2.png") !important;
+    background-size: cover;
+    background-attachment:fixed;
+}
+
+.bg-dark-01 h1 {
+    color: #ffffff !important;
+    font-size: calc(5vh + 1rem);
+    margin: 0 auto;
+    z-index: 2;
+}
+
+.floating-icons i:nth-child(1) { top: 20%; left: 10%; }
+.floating-icons i:nth-child(2) { bottom: 20%; right: 10%; animation-delay: 2s; }
+
+@keyframes floating {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}   
+
+.bg-dark-01 h5 {
+    color:#ffffff !important;
+    font-weight: 300;
+    z-index: 2;
+}
+
+.btn-primary {
+    background-color: #ff5722;
+    border-color: #ff5722;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+floating-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.icon-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box i {
+    font-size: 3.2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 12px rgba(0, 163, 224, 0.9)); 
+}
+
+.icon-box span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    background: rgba(0, 163, 224, 0.25); 
+    padding: 6px 15px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(4px);
+}
+
+/* Positionnement pour ne pas gêner le texte central */
+.ib-1 { top: 18%; left: 10%; }
+.ib-2 { bottom: 20%; left: 14%; }
+.ib-3 { top: 22%; right: 12%; }
+.ib-4 { bottom: 25%; right: 15%; }
+
+/* Couleur spécifique Digital Payment */
+.text-blue-digital {
+    color: #00A3E0 !important;
+}
+
+/* On force le conteneur à ignorer les marges parentes */
+.floating-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.icon-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+}
+
+/* 1. Haut Gauche */
+.ib-1 { 
+    top: 15%; 
+    left: 5%; 
+    right: auto; 
+}
+
+/* 2. Bas Gauche */
+.ib-2 { 
+    bottom: 15%; 
+    left: 8%; 
+    right: auto; 
+}
+
+/* 3. Haut Droite*/
+.ib-3 { 
+    top: 18%; 
+    right: 5%; 
+    left: auto !important; 
+}
+
+/* 4. Bas Droite */
+.ib-4 { 
+    bottom: 18%; 
+    right: 8%; 
+    left: auto !important; 
+}
+
+/* rebond + rotation */
+.icon-box.aos-animate {
+    animation: bounce-rotate 6s infinite ease-in-out;
+}
+
+@keyframes bounce-rotate {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(5deg); }
+}
+
+/* Style Badge */
+.badge-label {
+    background: #00A3E0;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-top: 10px;
+    border-left: 3px solid white;
+}
+
+
+@keyframes bounce-scroll {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+.scroll-bottom-container a{
+    position: absolute;
+    top:6em;
+    bottom: -10px;
+    left: 25em;
+}
+
+/* .button-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    animation: bounce-scroll 2s infinite;
+} */
+
+/* Harmonisation avec le bleu Digital Payment & Services */
+.button-circle-white-2:hover {
+    background-color: #00A3E0 !important;
+    border-color: #00A3E0 !important;
+    color: white !important;
+}
+
+#service {
+    margin-top: calc(10vh - 3px);
+    margin-bottom: 3em;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#service .p-lg-5 {
+    margin-left: 3em;
+}
+
+#service .bg-white.box-shadow {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px 30px;
+    position: relative;
+    top: 0;
+    box-shadow: 0 5px 0.4 rgba(0, 0, 0, 0.05);
+    height: 70%;
+    transition: transform 0.3s ease;
+}
+
+#service .bg-white.box-shadow:hover {
+    transform: translateY(-15px);
+    box-shadow: -25px 30px 20px rgba(24, 15, 15, 0.15);
+    cursor:pointer;
+}
+
+.container .row.g-5 {
+    margin: calc(5vh + 22px) 0 calc(5vh + 15px) calc(6vw + 10em) ;
+}
+
+.mb-3.text-gradient-1 {
+    font-size: calc(0.8rem + 0.5vw);
+    -webkit-text-fill-color: #007bff !important;
+    
+}
+
+.mt-3, .mt-4 {
+    padding: calc(2vh + 5px) calc(3vw + 10px) calc(2vh + 5px) calc(3vw + 10px);
+    font-size: 15px;
+}   
+
+.row.g-5 p {
+    color: black;
+    padding-top:calc(2vh + 2px);
+    text-align: justify;
+    font-size: 1.1rem;
+}
+
+/* Style pour le bouton spécifique Contact us*/
+.btn-hover-blue {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    position: relative;
+    z-index: 1;
+}
+
+/* Changement de couleur au survol */
+.btn-hover-blue:hover {
+    background: linear-gradient(90deg, #0000ff 0%, #00d4ff 100%) !important;
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 255, 0.2) !important;
+    border-color: transparent !important;
+}
+
+.offset-lg-3 {
+    text-align: center;
+    margin-left: calc(5vw - 3px);
+}

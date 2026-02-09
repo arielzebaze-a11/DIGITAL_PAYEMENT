@@ -1,0 +1,32 @@
+<div class="footer-custom section bg-white border-top py-5">
+  <div class="container">
+    <div class="row align-items-center g-3">
+      
+      <!-- Logo and Copy -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <h1 class="mb-1 fw-bold fs-5">Digital Payment And Services</h1>
+        <p class="small text-muted mb-0">&copy; 2025, All Rights Reserved.</p>
+      </div>
+
+      <!-- Contact Info and Social Links -->
+      <div class="col-12 col-md-6 col-lg-4 offset-lg-4 text-md-end">
+        <!-- Contact Info -->
+        <p class="small fw-medium mb-2">(+237) 695 22 33 42</p>
+
+        <!-- Social Links -->
+        <ul class="list-inline-sm mt-0">
+          <li *ngFor="let social of socialLinks" class="list-inline-item">
+            <a class="button-circle button-circle-sm button-circle-white-2 bg-black" routerLink="/">
+              <i [class]="social.icon"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+   
+
+     
+
+    </div><!-- end row -->
+  </div><!-- end container -->
+</div><!-- end section -->

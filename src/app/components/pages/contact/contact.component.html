@@ -1,0 +1,65 @@
+<app-header></app-header>
+
+<!-- Page title section -->
+<div class="section-xl bg-overlay bg-image parallax ">
+    <div class="bg-dark-04">
+        <div class="container text-center z-index-1 mx-auto">
+            <h1 class="fw-bold uppercase letter-spacing-1 m-0">Contact us</h1>
+        </div><!-- end container -->
+    </div>
+</div>
+<!-- end Page title section -->
+
+<!-- Contact section -->
+<div class="section pt-0">
+    <div class="container mx-auto">
+        <div class="row g-4 justify-content-center mt-4">
+            <div class="col-12 col-md-10 col-lg-8">
+                <!-- Contact Form -->
+                <div class="contact-form p-4 bg-white border-radius">
+                    <form (submit)="sendEmail($event)" #contactForm="ngForm">
+                        <div class="row g-3 contact-form-container input">
+                            <div class="col-12 col-sm-6">
+                                <div class="form-group mb-3" style="margin-right: 2.9em;">
+                                    <label class="visually-hidden" for="user_name">Name</label>
+                                    <input class="border-radius" type="text" minlength="2" maxlength="15"
+                                        [class.is-invalid]="userName.invalid && userName.touched" name="user_name" id="name"
+                                        placeholder="Name *" [(ngModel)]="formData.user_name" #userName="ngModel" required>
+                                    <div *ngIf="userName.invalid && userName.touched" class="invalid-feedback mrb-10">
+                                        Name is required.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <div class="form-group mb-3" style="margin-right: 2.5em;">
+                                    <label class="visually-hidden" for="user_email">Email</label>
+                                    <input class="border-radius" type="email" minlength="2" maxlength="35"
+                                        [class.is-invalid]="userEmail.invalid && userEmail.touched" name="user_email" class="md-input"
+                                        id="email" placeholder="Email *" [(ngModel)]="formData.user_email" #userEmail="ngModel" required
+                                        email>
+                                    <div *ngIf="userEmail.invalid && userEmail.touched" class="invalid-feedback mrb-10">
+                                        A valid email is required.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group contact-form-container textarea">
+                            <label class="visually-hidden" for="message">Project Details</label>
+                            <textarea class="border-radius" name="message"
+                                [class.is-invalid]="userMessage.invalid && userMessage.touched" class="md-textarea" id="message"
+                                rows="7" placeholder="Project Details" [(ngModel)]="formData.message" #userMessage="ngModel"
+                                required></textarea>
+                            <div *ngIf="userMessage.invalid && userMessage.touched" class="invalid-feedback mb-10">
+                                The message are required.
+                            </div>
+                        </div>
+                        <button type="submit" name="submit" class="button button-lg button-rounded button-font-2 button-gradient-1 btn-main-submit" [disabled]="contactForm.invalid" value="Send Message">Send Message</button>
+                    </form>
+                    <!-- Submit result -->
+                </div><!-- end contact-form -->
+            </div>
+        </div><!-- end row -->
+    </div><!-- end container -->
+</div>
+<!-- end Contact section -->
+
